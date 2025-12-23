@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For my beautiful wife 🤍</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: radial-gradient(circle at top, #6f2da8, #7e3eb2, #4f1c7c);
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+  cursor:pointer;
+}
+.container{
+  width:75vw;
+  max-width:720px;
+  height:80vh;
+  perspective:1200px;
+  position:relative;
+  z-index:2;
+}
+.title{
+  position:absolute;
+  top:-70px;
+  width:100%;
+  text-align:center;
+  font-family:'Pacifico',cursive;
+  font-size:2.3rem;
+  color:#fff;
+  text-shadow:0 0 8px #fff,0 0 18px #ffb6c1,0 0 30px #ff69b4,0 0 45px #ff1493;
+  animation:glowTitle 2.5s ease-in-out infinite alternate;
+  z-index:10;
+}
+@keyframes glowTitle{
+  from{text-shadow:0 0 8px #fff,0 0 18px #ffb6c1,0 0 30px #ff69b4,0 0 45px #ff1493;}
+  to{text-shadow:0 0 12px #fff,0 0 22px #ffb6c1,0 0 35px #ff69b4,0 0 55px #ff1493;}
+}
+.frame{
+  width:100%;
+  height:100%;
+  background:#c278e0;
+  border-radius:26px;
+  border:18px solid white;
+  box-shadow:0 30px 60px rgba(0,0,0,.25);
+  padding:50px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  transition: transform 1s ease, border-color 0.5s ease;
+  z-index:3;
+  overflow-y:auto;
+}
+.text{
+  color:white;
+  font-size:1.3rem;
+  line-height:1.9;
+  text-shadow:0 0 6px #ffd6ff,0 0 14px #ffb6c1;
+}
+.text::before{content:"🎀 ✨ "}
+.text::after{content:" ✨ 🎀"}
+.sparkle{
+  position:absolute;
+  pointer-events:none;
+  font-size:20px;
+  animation:spark .9s ease-out forwards;
+}
+@keyframes spark{
+  from{opacity:1;transform:scale(1);}
+  to{opacity:0;transform:scale(2);}
+}
+.nav-buttons{
+  position:absolute;
+  bottom:30px;
+  left:20px;
+  display:flex;
+  gap:10px;
+  z-index:5;
+}
+.nav-buttons button{
+  background: rgba(255,255,255,0.15);
+  color:white;
+  border:none;
+  font-size:1.5rem;
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  box-shadow:0 0 10px #ffb6c1,0 0 20px #ff69b4;
+  transition:transform 0.2s ease, box-shadow 0.3s ease;
+}
+.nav-buttons button:hover{
+  transform:scale(1.2);
+  box-shadow:0 0 15px #fff,0 0 25px #ffb6c1,0 0 35px #ff69b4;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="title">For my beautiful wife 🤍</div>
+  <div class="frame" id="frame">
+    <div class="text" id="text"></div>
+  </div>
+</div>
+
+<div class="nav-buttons">
+  <button id="prevBtn">⏪</button>
+  <button id="nextBtn">⏩</button>
+</div>
+
+<script>
+const slides=[
+"You are the most amazing person I’ve ever met.",
+"Being with you feels like home.",
+"Every small thing about you matters to me.",
+"I love how everything about you is perfect to me.",
+"You make ordinary moments special.",
+"I cannot live without you.",
+"You are my favorite thought that never ends.",
+"I am so in love with you I never want to lose you.",
+"You are the only one who knows me completely.",
+"I love you more than words can express.",
+"Thank you for being you.",
+"YOU ARE THE BEST!!!!",
+"You light up my world.",
+"My heart beats for you.",
+"Every day with you feels like magic.",
+Okay so 7 months have passed, almost 8 and 10 months since I first started talking to you, I swear I'm crazy I'm so in love with you, Honestly no one could ever love me like you do and you don't realise how much I want you, There is not a single thought in my head that does not include you it's crazy it's like I don't know, It feels good, It feels like I have found my forever which I definitely have and I just wanted to let you know that baby you're my everything, I cannot imagine myself without you, There is nothing without you, I know there are some problems there will be of course but I'll always love you no matter what, I sometimes do annoy you lol but remember I'll always love you and I'll be there for you every time you need me, Just tell me everything, your problems are my problems, you don't have to worry about anything, I'm always here, I love you and I'm just so glad that you're with me I could have never imagined it but here we are, hehe I love you so much you'll never know, I'm so devoted to you, And I'm so happy that I can call you my wife, YOU being mine is all I could ask from God honestly I want nothing else, I just need you with me, MERI BIWI NO.1 YAYYY,It makes me really really happy like whenever I'm sad I just look at you everything is gone I just fall in love again, Yk I love you more than you could ever imagine, You'll never go away from me I have you captured now so there's no escape, I love you meri jaan, You're my everything, You're so beautiful, I love everything you do honestly, I love when you cook,dance,sing,draw or just exist, I love you unconditionally, There's nothing that can change it I promise, Being with you feels like I have someone who's always there for me and we can just do anything together, I have never seen a woman so perfect in my life and I will never, there's only one Gennie in this world and she's mine, so the others can go elsewhere I don't care, I love youu, you're a goddess, I cannot believe you're mine, how are you so beautiful like damn baby give my eyes some rest, I love everything about you, I love ALL of YOU. I get to see you in 2026 now 😭, I wish I could hug you and love you but ah that's just sad, SO NOW DONT EVER DOUBT YOURSELF OKAY? YOURE MY FAVOURITE I LOVE YOU SO MUCH AND YOU'RE ABSOLUTELY PERFECT, I LOVE YOU MY BABYY.
+];
+
+let index=0;
+const textEl=document.getElementById("text");
+const frame=document.getElementById("frame");
+
+function showSlide(i){
+  textEl.innerHTML=slides[i].replace(/\n/g,'<br>');
+  frame.style.borderColor="#ff69b4";
+  setTimeout(()=>frame.style.borderColor="white",400);
+  // Different rotation for each slide
+  frame.style.transform = rotateZ(${(i%2===0?12:-8)+Math.floor(Math.random()*10)}deg);
+}
+
+// Click anywhere for sparkle
+document.body.addEventListener("click",(e)=>{
+  if(e.target.tagName!=="BUTTON"){
+    if(index<slides.length-1) index++;
+    showSlide(index);
+    const s=document.createElement("div");
+    s.className="sparkle";
+    s.textContent="✨";
+    s.style.left=e.clientX+"px";
+    s.style.top=e.clientY+"px";
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),900);
+  }
+});
+
+// Buttons
+document.getElementById("prevBtn").addEventListener("click",(e)=>{
+  e.stopPropagation();
+  if(index>0) index--;
+  showSlide(index);
+});
+document.getElementById("nextBtn").addEventListener("click",(e)=>{
+  e.stopPropagation();
+  if(index<slides.length-1) index++;
+  showSlide(index);
+});
+
+// initial
+showSlide(0);
+
+// Background sparkles
+function createBgSparkle(){
+  const s=document.createElement("div");
+  s.className="bg-sparkle";
+  s.textContent="✨";
+  s.style.left=Math.random()*window.innerWidth+"px";
+  s.style.top=window.innerHeight+10+"px";
+  s.style.fontSize=(10+Math.random()*20)+"px";
+  s.style.opacity=0.2+Math.random()*0.5;
+  document.body.appendChild(s);
+  const duration=10000+Math.random()*8000;
+  s.animate([{transform:translateY(0) rotate(0deg)},{transform:translateY(-${window.innerHeight+50}px) rotate(360deg)}],{duration:duration,iterations:1,easing:"linear"});
+  setTimeout(()=>s.remove(),duration);
+}
+setInterval(createBgSparkle,300);
+</script>
+</body>
+</html>
